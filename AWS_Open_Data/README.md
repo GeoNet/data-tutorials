@@ -12,6 +12,7 @@ The AWS Open Data dataset currently provides:
 - [Camera images](#camera)
 - [Coastal gauge data](#coastal)
 - [GNSS data](#gnss)
+- [Scandoas data](#scandoas)
 - [Seismic data products](#seismoprod)
 - [Digital waveform data](#waveform)
 - [Time Series data](#tseries)
@@ -33,6 +34,7 @@ Producing the following output:
 PRE camera/
 PRE coastal/
 PRE gnss/
+PRE scandoas/
 PRE seismic-products/
 PRE time-series/
 PRE waveforms/
@@ -220,6 +222,16 @@ Data are organized in "folders":
 
 Each folder contains a README file that provide details of the antenna change, raw and rinex data measured on the tie-in temporary station.
 Temporary tie-in data are named using the first 3 characters of the continuous site, followed by "1".
+
+### <a name="scandoas"></a>Scandoas raw data products
+Scanned Differential Optical Absorption Spectrometer (scanDOAS) technology used for SO2 concentration measurement from ground-based measurements. 
+
+Data are provided in raw `.pak` format.
+
+prexix | content
+-- | --
+`scandoas/` | raw data from scandoas continuous network
+
 
 ### <a name="seismoprod"></a>Seismic data products
 Dataset derived by the processing and analysis of raw data recorded by the GeoNet seismic sensors networks.
